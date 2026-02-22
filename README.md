@@ -1,4 +1,4 @@
-# PDF Studio Pro (Qt Edition)
+# PDF Studio (Qt Edition)
 
 A modern, high-performance desktop PDF toolkit built with Python and PySide6 (Qt).
 
@@ -49,3 +49,4 @@ If you encounter any issues or have suggestions, please open an issue on the [Gi
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
